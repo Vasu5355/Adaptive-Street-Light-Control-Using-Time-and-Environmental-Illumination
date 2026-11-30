@@ -274,63 +274,58 @@ Refer to the LPC2148 board documentation for the exact RTC crystal and backup-su
 
 ## 10. Project Folder Structure
 
-The source code is organized into folders based on each peripheral and function.
+The repository is organized by peripheral and function. Each source file is kept in one location under `Source_Code`; duplicate copies are not kept in the repository root.
 
 ```text
 Adaptive-Street-Light-Control/
 │
 ├── README.md
-├── Source_Code/
-│   ├── Main/
-│   │   ├── maiin.c
-│   │   ├── defines.h
-│   │   └── types.h
-│   ├── ADC/
-│   │   ├── adc.c
-│   │   ├── adc.h
-│   │   └── adc_defines.h
-│   ├── RTC/
-│   │   ├── rtc.c
-│   │   ├── rtc.h
-│   │   └── rtc_defines.h
-│   ├── LCD/
-│   │   ├── lcd.c
-│   │   ├── lcd.h
-│   │   └── lcd_definesh.h
-│   ├── Keypad/
-│   │   ├── kpm2.c
-│   │   ├── kpm.h
-│   │   └── kpm_defines.h
-│   ├── Timer/
-│   │   ├── timer.c
-│   │   ├── timer.h
-│   │   └── timer_defines.h
-│   ├── Interrupt/
-│   │   ├── eint.c
-│   │   └── eint.h
-│   ├── LED_Control/
-│   │   ├── led_status.c
-│   │   └── led_status.h
-│   ├── RTC_Editing/
-│   │   ├── edit.c
-│   │   └── edit.h
-│   └── Delay/
-│       ├── delay.c
-│       └── delay.h
-│
-├── Hardware/
-│   └── Circuit_Diagram/
-├── Simulation/
-│   └── Proteus/
 ├── Documentation/
-│   └── Project_Report.pdf (currently kept at repository root)
-└── Adaptive Street Light Control Using Time and Environmental Illumination.pdf
+│   └── Adaptive Street Light Control Using Time and Environmental Illumination.pdf
+└── Source_Code/
+    ├── Main/
+    │   ├── maiin.c
+    │   ├── defines.h
+    │   └── types.h
+    ├── ADC/
+    │   ├── adc.c
+    │   ├── adc.h
+    │   └── adc_defines.h
+    ├── RTC/
+    │   ├── rtc.c
+    │   ├── rtc.h
+    │   └── rtc_defines.h
+    ├── LCD/
+    │   ├── lcd.c
+    │   ├── lcd.h
+    │   └── lcd_definesh.h
+    ├── Keypad/
+    │   ├── kpm2.c
+    │   ├── kpm.h
+    │   └── kpm_defines.h
+    ├── Timer/
+    │   ├── timer.c
+    │   ├── timer.h
+    │   └── timer_defines.h
+    ├── Interrupt/
+    │   ├── eint.c
+    │   └── eint.h
+    ├── LED_Control/
+    │   ├── led_status.c
+    │   └── led_status.h
+    ├── RTC_Editing/
+    │   ├── edit.c
+    │   └── edit.h
+    └── Delay/
+        ├── delay.c
+        └── delay.h
 ```
 
 ### Folder Description
 
 | Folder | Purpose |
 |---|---|
+| `Documentation` | Project report PDF |
 | `Main` | Main program and common definitions |
 | `ADC` | LDR analog-to-digital conversion |
 | `RTC` | Real-Time Clock configuration |
@@ -341,12 +336,7 @@ Adaptive-Street-Light-Control/
 | `LED_Control` | Streetlight ON/OFF logic |
 | `RTC_Editing` | RTC time editing |
 | `Delay` | Software delay functions |
-| `Hardware` | Circuit diagrams and connection details |
-| `Simulation` | Proteus simulation files |
-| `Documentation` | Project report and documentation |
 
-**Note:** The source files are also retained in the repository root for now. The copies in `Source_Code` provide the organized folder layout. The project report PDF remains at the repository root until it is moved into `Documentation`.
- 
 ## 11. How to Build the Project Using Keil
 
 Follow these steps to compile the project.

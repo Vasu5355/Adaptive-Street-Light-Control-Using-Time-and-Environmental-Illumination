@@ -428,6 +428,8 @@ After powering ON the board:
 
 ### RTC Editing
 
+<img width="321" height="284" alt="image" src="https://github.com/user-attachments/assets/924e873f-34c6-4577-aa53-63307908594d" />
+
 The system supports RTC editing using the external interrupt and keypad.
 
 1. Press the button connected to EINT0.

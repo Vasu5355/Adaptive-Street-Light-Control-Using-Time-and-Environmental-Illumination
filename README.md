@@ -274,81 +274,79 @@ Refer to the LPC2148 board documentation for the exact RTC crystal and backup-su
 
 ## 10. Project Folder Structure
 
-The uploaded source archive contains the following files:
+The source code is organized into folders based on each peripheral and function.
 
 ```text
 Adaptive-Street-Light-Control/
 │
-├── maiin.c
+├── README.md
+├── Source_Code/
+│   ├── Main/
+│   │   ├── maiin.c
+│   │   ├── defines.h
+│   │   └── types.h
+│   ├── ADC/
+│   │   ├── adc.c
+│   │   ├── adc.h
+│   │   └── adc_defines.h
+│   ├── RTC/
+│   │   ├── rtc.c
+│   │   ├── rtc.h
+│   │   └── rtc_defines.h
+│   ├── LCD/
+│   │   ├── lcd.c
+│   │   ├── lcd.h
+│   │   └── lcd_definesh.h
+│   ├── Keypad/
+│   │   ├── kpm2.c
+│   │   ├── kpm.h
+│   │   └── kpm_defines.h
+│   ├── Timer/
+│   │   ├── timer.c
+│   │   ├── timer.h
+│   │   └── timer_defines.h
+│   ├── Interrupt/
+│   │   ├── eint.c
+│   │   └── eint.h
+│   ├── LED_Control/
+│   │   ├── led_status.c
+│   │   └── led_status.h
+│   ├── RTC_Editing/
+│   │   ├── edit.c
+│   │   └── edit.h
+│   └── Delay/
+│       ├── delay.c
+│       └── delay.h
 │
-├── adc.c
-├── adc.h
-├── adc_defines.h
-│
-├── rtc.c
-├── rtc.h
-├── rtc_defines.h
-│
-├── lcd.c
-├── lcd.h
-├── lcd_definesh.h
-│
-├── kpm2.c
-├── kpm.h
-├── kpm_defines.h
-│
-├── timer.c
-├── timer.h
-├── timer_defines.h
-│
-├── eint.c
-├── eint.h
-│
-├── led_status.c
-├── led_status.h
-│
-├── edit.c
-├── edit.h
-│
-├── delay.c
-├── delay.h
-│
-├── defines.h
-└── types.h
+├── Hardware/
+│   └── Circuit_Diagram/
+├── Simulation/
+│   └── Proteus/
+├── Documentation/
+│   └── Project_Report.pdf (currently kept at repository root)
+└── Adaptive Street Light Control Using Time and Environmental Illumination.pdf
 ```
 
-### File Description
+### Folder Description
 
-| File | Description |
+| Folder | Purpose |
 |---|---|
-| `maiin.c` | Main program; initializes peripherals and executes the main loop |
-| `adc.c` | Initializes ADC and reads LDR voltage |
-| `adc.h` | ADC function declarations |
-| `adc_defines.h` | ADC clock and register bit definitions |
-| `rtc.c` | Initializes RTC and displays time |
-| `rtc.h` | RTC function declarations |
-| `rtc_defines.h` | RTC clock and control definitions |
-| `lcd.c` | LCD interfacing functions |
-| `lcd.h` | LCD function declarations |
-| `lcd_definesh.h` | LCD commands and pin definitions |
-| `kpm2.c` | 4x4 keypad scanning and numeric input functions |
-| `kpm.h` | Keypad function declarations |
-| `kpm_defines.h` | Keypad row and column pin definitions |
-| `timer.c` | Timer0 initialization and timeout functions |
-| `timer.h` | Timer function declarations |
-| `timer_defines.h` | Timer0 register bit definitions |
-| `eint.c` | External interrupt initialization and ISR |
-| `eint.h` | External interrupt declarations |
-| `led_status.c` | RTC and LDR based LED control |
-| `led_status.h` | LED control function declaration |
-| `edit.c` | RTC editing menu |
-| `edit.h` | RTC editing function declaration |
-| `delay.c` | Software delay functions |
-| `delay.h` | Delay function declarations |
-| `defines.h` | Common bit manipulation macros |
-| `types.h` | User-defined data types |
+| `Main` | Main program and common definitions |
+| `ADC` | LDR analog-to-digital conversion |
+| `RTC` | Real-Time Clock configuration |
+| `LCD` | LCD interfacing |
+| `Keypad` | Keypad scanning and input |
+| `Timer` | Timer0 configuration |
+| `Interrupt` | External interrupt handling |
+| `LED_Control` | Streetlight ON/OFF logic |
+| `RTC_Editing` | RTC time editing |
+| `Delay` | Software delay functions |
+| `Hardware` | Circuit diagrams and connection details |
+| `Simulation` | Proteus simulation files |
+| `Documentation` | Project report and documentation |
 
-
+**Note:** The source files are also retained in the repository root for now. The copies in `Source_Code` provide the organized folder layout. The project report PDF remains at the repository root until it is moved into `Documentation`.
+ 
 ## 11. How to Build the Project Using Keil
 
 Follow these steps to compile the project.

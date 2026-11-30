@@ -655,14 +655,10 @@ By considering both time and actual environmental light conditions, the system a
 
 ## Author and Contributions
 
-**Project:** Adaptive Street Light Control Using Time and Environmental Illumination
+Dinesh Reddy
 
-**Microcontroller:** LPC2148
+Embedded Systems | ARM7 (LPC2148) | Embedded C | Microcontrollers | IoT
 
-**Programming Language:** Embedded C
-
-**Development Environment:** Keil µVision
-
-**Simulation:** Proteus
+- LinkedIn : [Connect with Me]([url](https://www.linkedin.com/in/bareddy-dinesh-reddy/))
 
 ---

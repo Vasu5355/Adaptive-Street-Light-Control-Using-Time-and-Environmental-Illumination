@@ -659,6 +659,6 @@ Dinesh Reddy
 
 Embedded Systems | ARM7 (LPC2148) | Embedded C | Microcontrollers | IoT
 
-- LinkedIn : [Connect with Me]([url](https://www.linkedin.com/in/bareddy-dinesh-reddy/))
+- LinkedIn : bareddy-dinesh-reddy
 
 ---

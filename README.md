@@ -274,8 +274,6 @@ Refer to the LPC2148 board documentation for the exact RTC crystal and backup-su
 
 ## 10. Project Folder Structure
 
-The repository is organized by peripheral and function. Each source file is kept in one location under `Source_Code`; duplicate copies are not kept in the repository root.
-
 ```text
 Adaptive-Street-Light-Control/
 │
@@ -283,59 +281,43 @@ Adaptive-Street-Light-Control/
 ├── Documentation/
 │   └── Adaptive Street Light Control Using Time and Environmental Illumination.pdf
 └── Source_Code/
-    ├── Main/
-    │   ├── maiin.c
-    │   ├── defines.h
-    │   └── types.h
-    ├── ADC/
-    │   ├── adc.c
-    │   ├── adc.h
-    │   └── adc_defines.h
-    ├── RTC/
-    │   ├── rtc.c
-    │   ├── rtc.h
-    │   └── rtc_defines.h
-    ├── LCD/
-    │   ├── lcd.c
-    │   ├── lcd.h
-    │   └── lcd_definesh.h
-    ├── Keypad/
-    │   ├── kpm2.c
-    │   ├── kpm.h
-    │   └── kpm_defines.h
-    ├── Timer/
-    │   ├── timer.c
-    │   ├── timer.h
-    │   └── timer_defines.h
-    ├── Interrupt/
-    │   ├── eint.c
-    │   └── eint.h
-    ├── LED_Control/
-    │   ├── led_status.c
-    │   └── led_status.h
-    ├── RTC_Editing/
-    │   ├── edit.c
-    │   └── edit.h
-    └── Delay/
-        ├── delay.c
-        └── delay.h
+    ├── .gitkeep
+    ├── adc_defines.h
+    ├── adc.c
+    ├── adc.h
+    ├── defines.h
+    ├── delay.c
+    ├── delay.h
+    ├── edit.c
+    ├── edit.h
+    ├── eint.c
+    ├── eint.h
+    ├── kpm_defines.h
+    ├── kpm.h
+    ├── kpm2.c
+    ├── lcd_definesh.h
+    ├── lcd.c
+    ├── lcd.h
+    ├── led_status.c
+    ├── led_status.h
+    ├── maiin.c
+    ├── rtc_defines.h
+    ├── rtc.c
+    ├── rtc.h
+    ├── timer_defines.h
+    ├── timer.c
+    ├── timer.h
+    └── types.h
 ```
+
+All project source and header files are kept together in the `Source_Code` folder. This makes the project easier to download and add to Keil µVision.
 
 ### Folder Description
 
 | Folder | Purpose |
 |---|---|
 | `Documentation` | Project report PDF |
-| `Main` | Main program and common definitions |
-| `ADC` | LDR analog-to-digital conversion |
-| `RTC` | Real-Time Clock configuration |
-| `LCD` | LCD interfacing |
-| `Keypad` | Keypad scanning and input |
-| `Timer` | Timer0 configuration |
-| `Interrupt` | External interrupt handling |
-| `LED_Control` | Streetlight ON/OFF logic |
-| `RTC_Editing` | RTC time editing |
-| `Delay` | Software delay functions |
+| `Source_Code` | All Embedded C source files and header files |
 
 ## 11. How to Build the Project Using Keil
 

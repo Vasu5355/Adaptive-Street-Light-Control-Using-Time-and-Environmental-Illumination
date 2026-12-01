@@ -206,6 +206,9 @@ The following table describes the connections used by the source code.
 
 The LCD is configured in 8-bit mode.
 
+<img width="515" height="388" alt="image" src="https://github.com/user-attachments/assets/d36db12e-eeac-4519-9d1f-c1f3751cdbdd" />
+
+
 | LCD Pin | LPC2148 Pin |
 |---|---|
 | D0 | P0.8 |
@@ -233,6 +236,8 @@ The LDR should be connected through a voltage-divider circuit. Ensure that the a
 **Important:** The uploaded Proteus schematic shows the LDR connected to P0.27 / AD0.0, while the uploaded source code selects P0.28 / AD0.1. Update the schematic connection to P0.28 / AD0.1, or modify the source code consistently before testing. The source code and circuit must use the same ADC channel.
 
 ### Keypad Connections
+
+<img width="515" height="388" alt="image" src="https://github.com/user-attachments/assets/8e63b7c0-1e2e-4e43-9a48-87f0062c739c" />
 
 | Keypad Signal | LPC2148 Pin |
 |---|---|
@@ -379,6 +384,8 @@ If errors occur, check the device header, startup file, source-file list, and in
 ## 12. How to Upload the Program to LPC2148
 
 After successfully compiling the program, upload it to the development board using Flash Magic.
+
+<img width="508" height="488" alt="image" src="https://github.com/user-attachments/assets/b9e640e8-2e03-4cf8-9013-9608c17a1d38" />
 
 ### Step 1: Connect the Board
 

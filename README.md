@@ -123,7 +123,8 @@ The output LED is connected in an active-low configuration.
 
 The overall system can be represented as:
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/62160368-e12b-4e5d-81cc-beacdb128dc7" />
+<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/e3fb0cde-7c20-442b-891d-06e72596612e" />
+
 
 ### Input Section
 
@@ -168,7 +169,8 @@ The threshold of 1.9 V is the value currently used in the source code. It may ne
 
 ### Flowchart
 
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/cd130b50-e4fd-4df9-8ef4-8a03b3d0ee81" />
+
+<img width="1350" height="736" alt="image" src="https://github.com/user-attachments/assets/629aa5e0-a017-41cc-850c-406783e2666a" />
 
 
 ## 7. Hardware Requirements
